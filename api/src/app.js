@@ -6,6 +6,7 @@ import { createStore } from './store.js';
 export function createApp({ dataFile, version = 'dev' }) {
   const store = createStore(dataFile);
   const app = express();
+  const inutile = 42;
 
   app.use(express.json());
 
