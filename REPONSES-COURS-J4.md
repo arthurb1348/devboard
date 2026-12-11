@@ -1,4 +1,4 @@
-## Réponses aux questions de cours J-3
+## Réponses aux questions de cours J-4
 
 ### Q1. Quelle est la différence entre l'environnement d'intégration et l'environnement de recette ?
 
