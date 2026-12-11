@@ -1,4 +1,4 @@
-## Réponses aux questions J-2
+## Réponses aux questions J-3
 
 ### Q1. Relevez les notes de fiabilité (Reliability), de sécurité (Security) et de maintenabilité (Maintainability) de DevBoard, ainsi que le verdict du quality gate.
 
